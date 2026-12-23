@@ -1,0 +1,13 @@
+# 依赖列表（固定大版本以保证本地与 Google Colab 行为一致）
+torch>=2.2.0,<3.0.0
+tianshou>=2.1.0,<3.0.0
+gymnasium>=1.0.0,<2.0.0
+mujoco>=3.0.0
+imageio>=2.30.0
+numpy>=1.24.4
+pandas>=2.0.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+pyyaml>=6.0
+tqdm>=4.66.0
+tensorboard>=2.15.0

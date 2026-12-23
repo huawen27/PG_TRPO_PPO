@@ -1,0 +1,73 @@
+algo: pg
+cli_args:
+  config: null
+  algo: pg
+  env: Hopper-v5
+  seed: 1
+  total_steps: 300000
+  step_per_collect: 2048
+  batch_size: 64
+  repeat: 10
+  eps_clip: 0.2
+  max_kl: 0.01
+  backtrack_coeff: 0.8
+  max_backtracks: 10
+  cg_iters: 10
+  damping: 0.1
+  lr: 0.003
+  critic_lr: 0.001
+  lr_decay: true
+  gamma: 0.99
+  gae_lambda: 0.95
+  vf_coef: 0.5
+  ent_coef: 0.0
+  max_grad_norm: 0.5
+  adv_norm: true
+  batch_return_norm: true
+  obs_norm: true
+  hidden_sizes:
+  - 64
+  - 64
+  activation: tanh
+  num_train_envs: 8
+  eval_interval: 10240
+  eval_episodes: 10
+  final_eval_episodes: 20
+  eval_seed_base: 10000
+  device: auto
+  num_threads: 1
+  run_name: main_pg_Hopper-v5_lr0.003_seed1
+  output_dir: C:\Users\joey\Desktop\课程ppt\最优化技术\ppo_project\results
+  quiet: true
+env_metadata:
+  env_id: Hopper-v5
+  gymnasium_version: 1.4.0
+  max_episode_steps: 1000
+  reward_threshold: 3800.0
+  obs_shape:
+  - 11
+  action_space: Box(-1.0, 1.0, (3,), float32)
+  obs_norm: true
+  obs_clip: 10.0
+network:
+  hidden_sizes:
+  - 64
+  - 64
+  activation: tanh
+  actor_params: 5126
+  critic_params: 4993
+  total_params: 10119
+  action_type: continuous
+hardware_and_versions:
+  python_version: 3.13.11
+  os: Windows 11 (AMD64)
+  cpu_count: 16
+  processor: AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD
+  device: cpu
+  torch_version: 2.7.0
+  tianshou_version: 2.1.0
+  gymnasium_version: 1.4.0
+  numpy_version: 2.4.1
+  mujoco_version: 4.1.0
+  gpu_name: null
+n_iterations: 147

@@ -1,0 +1,29 @@
+# Default MuJoCo PPO-Clip hyperparameters (aligned with Schulman et al. 2017 & Tianshou 2.1.0)
+# Teammates implementing PG and TRPO should keep env, total_steps, seeds, network,
+# obs_norm, gamma, gae_lambda, and evaluation settings identical for fair comparison.
+
+env: Hopper-v5
+total_steps: 300000
+step_per_collect: 2048
+batch_size: 64
+repeat: 10
+eps_clip: 0.2
+lr: 0.0003
+lr_decay: true
+gamma: 0.99
+gae_lambda: 0.95
+vf_coef: 0.5
+ent_coef: 0.0
+max_grad_norm: 0.5
+value_clip: false
+adv_norm: true
+recompute_adv: false
+return_scaling: false
+obs_norm: true
+hidden_sizes: [64, 64]
+activation: tanh
+num_train_envs: 8
+eval_interval: 10240
+eval_episodes: 10
+final_eval_episodes: 20
+eval_seed_base: 10000
